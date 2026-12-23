@@ -1,5 +1,5 @@
 country,iso3,first_year,earlier_date,earlier_type,years_lost,men_first_year,independent_then,status_now,dated_from,note
-Afghanistan,AFG,1964,,,,1931,true,"legal right, no national elections",,The index keeps the 1964 right in place through both periods of Taliban rule. No national election has been held since 2019.
+Afghanistan,AFG,1964,,,,1931,true,"legal right, no national elections",,The index keeps the 1964 right in place through both periods of Taliban rule and records no national elections at the end of 2025.
 Albania,ALB,1946,1920,other sources,,1920,true,can vote,,Some sources give 1920. The index dates the vote for all women to 1946.
 Algeria,DZA,1962,,,,1946,true,can vote,,
 Andorra,AND,1970,,,,1933,true,can vote,,
@@ -11,15 +11,15 @@ Australia,AUS,1901,,,,1896,true,can vote,,The index leaves out that most Aborigi
 Austria,AUT,1918,,,,1896,true,can vote,,
 Azerbaijan,AZE,1922,,,,1922,true,can vote,USSR,
 Bahamas,BHS,1956,,,,1956,false,can vote,,
-Bahrain,BHR,2002,,,,1973,true,can vote,,"Some lists give 1973, but women could not vote in that year's election. They first voted nationally in 2002."
+Bahrain,BHR,2002,,,,1973,true,can vote,,"Some lists give 1973, but women could not vote in that year's election. They first voted in a parliamentary election in 2002."
 Bangladesh,BGD,1956,,,,1956,true,"legal right, no national elections",Pakistan,Dated from when it was part of Pakistan. The index records no elected parliament at the end of 2025.
 Barbados,BRB,1950,,,,1950,false,can vote,,
 Belarus,BLR,1922,,,,1922,true,can vote,USSR,
-Belgium,BEL,1949,1919,some women,,1894,true,can vote,,"A small group, mainly war widows, could vote nationally from 1919. The law for all women passed in 1948 and they first voted nationally in 1949."
+Belgium,BEL,1949,1919,some women,,1894,true,can vote,,A small group of women could vote nationally from 1919. The index dates the vote for all to 1949.
 Belize,BLZ,1954,,,,1954,false,can vote,,
 Benin,BEN,1956,,,,1956,false,can vote,,
-Bhutan,BTN,2007,,,,2007,true,can vote,,"Before the first general election, in 2007-2008, voting was by household and in local matters."
-Bolivia,BOL,1952,1938,some women,,1952,true,can vote,,"Some women could vote from 1938. The vote for all adults, without a literacy rule, came in 1952."
+Bhutan,BTN,2007,,,,2007,true,can vote,,"Before the first general election, in 2007-2008, voting was by household."
+Bolivia,BOL,1952,1945,local elections only,,1952,true,can vote,,"Women who could read and write could vote in local elections from 1945. The vote for all adults, without a literacy rule, came in 1952."
 Bosnia and Herzegovina,BIH,1945,,,,1920,true,can vote,Yugoslavia,
 Botswana,BWA,1961,,,,1961,false,can vote,,
 Brazil,BRA,1985,1932,some women,,1985,true,can vote,,Women who could read and write could vote from 1932. People who could not were barred until 1985.
@@ -33,9 +33,9 @@ Canada,CAN,1920,1917,some women,,1920,true,can vote,,Some women could vote from 
 Cape Verde,CPV,1975,,,,1975,true,can vote,,
 Central African Republic,CAF,1957,,,,1957,false,can vote,,
 Chad,TCD,1957,,,,1957,false,can vote,,
-Chile,CHL,1970,1949,some women,,1970,true,can vote,,Women who could read and write could vote in national elections from 1949. The literacy rule ended in 1970.
+Chile,CHL,1970,1949,some women,,1970,true,can vote,,Women who could read and write could vote in national elections from 1949. The index dates the vote for all to 1970.
 China,CHN,1947,,,,1947,true,"legal right, no national elections",,"The index dates the right to 1947, two years before the People's Republic. It records no national elections since 1949: the national legislature is chosen indirectly."
-Colombia,COL,1957,1954,law passed,,1853,true,can vote,,The law passed in 1954; women first voted in the 1957 referendum.
+Colombia,COL,1957,1954,law passed,,1853,true,can vote,,The law passed in 1954. The index dates the vote to 1957.
 Comoros,COM,1957,,,,1957,false,can vote,,
 Congo,COG,1957,,,,1957,false,can vote,,
 Costa Rica,CRI,1949,,,,1949,true,can vote,,
@@ -50,7 +50,7 @@ Djibouti,DJI,1957,,,,1957,false,can vote,,
 Dominica,DMA,1951,,,,1951,false,can vote,,
 Dominican Republic,DOM,1942,,,,1865,true,can vote,,
 East Timor,TLS,1953,,,,1953,false,can vote,,
-Ecuador,ECU,1978,1929,some women,,1978,true,can vote,,Women who could read and write could vote from 1929. The literacy rule ended with the 1978 constitution.
+Ecuador,ECU,1978,1929,some women,,1978,true,can vote,,Women who could read and write could vote from 1929. The index dates the vote for all to 1978.
 Egypt,EGY,1956,,,,1923,true,can vote,,
 El Salvador,SLV,1950,1939,some women,,1883,true,can vote,,"Some women, those who could read and write and were older, could vote from 1939."
 Equatorial Guinea,GNQ,1968,,,,1968,true,can vote,,
@@ -64,23 +64,23 @@ France,FRA,1944,,,,1792,false,can vote,,Granted in 1944; women first voted in 19
 Gabon,GAB,1957,,,,1957,false,can vote,,
 Gambia,GMB,1960,,,,1960,false,can vote,,
 Georgia,GEO,1922,,,,1922,true,can vote,USSR,
-Germany,DEU,1919,,,,1871,true,can vote,,Granted in November 1918; women first voted in January 1919. The index has no row for Germany as a whole from 1945 to 1989.
+Germany,DEU,1919,,,,1871,true,can vote,,Granted in November 1918. The index has no row for Germany as a whole from 1945 to 1989.
 Ghana,GHA,1951,,,,1951,false,can vote,,
 Greece,GRC,1956,1952,law passed,,1844,true,can vote,,The law passed in 1952; women first voted in a general election in 1956.
 Grenada,GRD,1951,,,,1951,false,can vote,,
-Guatemala,GTM,1966,1946,some women,,1956,true,can vote,,Women who could read and write could vote from about 1946. The literacy rule ended twenty years later.
+Guatemala,GTM,1966,1945,some women,,1956,true,can vote,,Women who could read and write could vote from 1945. The index dates the vote for all to 1966.
 Guinea,GIN,1957,,,,1957,false,can vote,,
 Guinea-Bissau,GNB,1974,,,,1974,true,"legal right, no national elections",,
 Guyana,GUY,1952,,,,1952,false,can vote,,
 Haiti,HTI,1950,,,,1950,true,"legal right, no national elections",,
 Honduras,HND,1954,,,,1894,true,can vote,,
 Hungary,HUN,1919,,,1922-1944,1919,true,can vote,,The vote was cut back for both women and men between 1922 and 1944.
-Iceland,ISL,1915,,,,1915,false,can vote,,In 1915 only women aged 40 and over could vote. Equal ages came in 1920. The index does not count age limits.
-India,IND,1950,,,,1950,true,can vote,,"The index says 1947. Its author has confirmed to Our World in Data that this is an error for 1950, when the constitution took effect, so 1950 is used here."
+Iceland,ISL,1915,,,,1915,false,can vote,,In 1915 only women aged 40 and over could vote. The index does not count age limits.
+India,IND,1950,1934,some women,,1950,true,can vote,,"Some women could vote under British rule, and did in the 1934 national election. The index says 1947 for all. Its author has confirmed to Our World in Data that this is an error for 1950, when the constitution took effect, so 1950 is used here."
 Indonesia,IDN,1953,1945,other sources,,1953,true,can vote,,"Other sources give 1945, the year of the first constitution. The first national election was in 1955."
 Iran,IRN,1963,,,,1914,true,can vote,,
 Iraq,IRQ,1958,,,,1924,true,can vote,,"The index says 1958, after the revolution, but no national election followed until 1980, the year other sources give."
-Ireland,IRL,1918,,,,1918,false,can vote,,"In 1918 only women aged 30 and over could vote. Equal ages came in 1922-1923. The index counts Ireland from 1918 but the United Kingdom, which had the same rule, from 1928."
+Ireland,IRL,1918,,,,1918,false,can vote,,"In 1918 only women aged 30 and over who met a property test could vote. The index counts Ireland from 1918 but the United Kingdom, which had the same rule, from 1928, and does not say why."
 Israel,ISR,1949,,,,1949,true,can vote,,
 Italy,ITA,1946,,,,1913,true,can vote,,Granted in 1945; women first voted in a national election in June 1946.
 Jamaica,JAM,1944,,,,1944,false,can vote,,
@@ -121,7 +121,7 @@ Mozambique,MOZ,1975,,,,1975,true,can vote,,
 Myanmar,MMR,1948,1935,some women,,1948,true,"legal right, no national elections",,Some women could vote under British rule. The index dates the vote for all to independence in 1948.
 Namibia,NAM,1990,,,,1990,true,can vote,,
 Nauru,NRU,1951,,,,1951,false,can vote,,
-Nepal,NPL,1958,1951,other sources,,1958,true,can vote,,Other sources give 1951. The first national election was in 1959.
+Nepal,NPL,1958,1951,other sources,,1958,true,can vote,,Other sources give 1951. The index uses 1958.
 Netherlands,NLD,1922,1919,law passed,,1917,true,can vote,,The law passed in 1919; women first voted nationally in 1922.
 New Zealand,NZL,1893,,,,1879,false,can vote,,A self-governing British colony at the time. Women could not stand for parliament until 1919.
 Nicaragua,NIC,1957,,,,1893,true,can vote,,
@@ -133,18 +133,18 @@ Norway,NOR,1913,1907,some women,,1898,true,can vote,,Women who met an income tes
 Oman,OMN,2003,,,,2003,true,can vote,,
 Pakistan,PAK,1956,1947,other sources,,1956,true,can vote,,"Other sources give 1947, the year of independence. The index uses 1956, the year of the first constitution."
 Palau,PLW,1979,,,,1979,false,can vote,,
-Palestine (Gaza),PSE,,,,,,,"no vote, no national elections",,"The index lists Gaza and the West Bank separately. It records no right to vote in Gaza since 2007, for men or women."
+Palestine (Gaza),PSE,,,,,,,"no vote, no national elections",,"The index lists Gaza and the West Bank separately and records no right to vote in Gaza since 2007, for men or women. People there voted in the Palestinian elections of 1996 and 2006."
 Palestine (West Bank),PSE,1996,,,,1996,false,"legal right, no national elections",,The index lists the West Bank and Gaza separately. The last legislative election was in 2006.
 Panama,PAN,1946,1941,some women,,1903,true,can vote,,Women's vote had extra conditions from 1941 to 1946.
 Papua New Guinea,PNG,1964,,,,1951,false,can vote,,
 Paraguay,PRY,1961,,,,1876,true,can vote,,
 Peru,PER,1979,1955,some women,,1979,true,can vote,,Women who could read and write could vote from 1955. The literacy rule ended with the 1979 constitution.
-Philippines,PHL,1973,1937,some women,,1973,true,can vote,,Women who could read and write could vote from 1937. The 1973 constitution ended the literacy rule.
+Philippines,PHL,1973,1937,some women,,1973,true,can vote,,Women who could read and write could vote from 1937. The index dates the vote for all to 1973.
 Poland,POL,1919,,,,1919,true,can vote,,
 Portugal,PRT,1975,1931,some women,,1975,true,can vote,,Women with a certain level of schooling could vote from 1931. Limits on people who could not read ended after the 1974 revolution.
 Qatar,QAT,,,,,,,"no vote, no national elections",,"Elections to the advisory council were held once, in 2021, with many citizens of both sexes excluded, and abolished in 2024."
-Romania,ROU,1946,1929,some women,,1918,true,can vote,,"Some women could vote in local elections from 1929, and with restrictions nationally from the late 1930s."
-Russia,RUS,1917,,,,1905,true,can vote,,Women first voted nationally in November 1917.
+Romania,ROU,1946,1929,local elections only,,1918,true,can vote,,"Some women could vote in local elections from 1929, and with restrictions nationally from the late 1930s."
+Russia,RUS,1917,,,,1905,true,can vote,,
 Rwanda,RWA,1961,,,,1961,false,can vote,,
 Saint Kitts and Nevis,KNA,1952,,,,1952,false,can vote,,
 Saint Lucia,LCA,1951,,,,1951,false,can vote,,
@@ -152,7 +152,7 @@ Saint Vincent and the Grenadines,VCT,1951,,,,1951,false,can vote,,
 Samoa,WSM,1990,,,,1990,true,can vote,,
 San Marino,SMR,1957,,,,1909,true,can vote,,
 Sao Tome and Principe,STP,1975,,,,1975,true,can vote,,
-Saudi Arabia,SAU,,,,,,,"no vote, no national elections",,No national elections. Women have voted in local elections since 2015.
+Saudi Arabia,SAU,,,,,,,"no vote, no national elections",,No national elections. Women first voted in local elections in 2015.
 Senegal,SEN,1946,,,,1946,false,can vote,,
 Serbia,SRB,1945,,,,1920,true,can vote,Yugoslavia,
 Seychelles,SYC,1967,,,,1967,false,can vote,,
@@ -165,7 +165,7 @@ Somalia,SOM,1958,,,2012-,1956,false,"no vote, no national elections",,"Since 201
 Somaliland,,2003,,,,2003,false,can vote,,
 South Africa,ZAF,1994,1930,some women,,1994,true,can vote,,"White women could vote from 1930, Coloured and Indian women from 1984, and Black women only from 1994."
 South Korea,KOR,1948,,,,1948,true,can vote,,
-South Sudan,SSD,1964,,,,1953,true,"legal right, no national elections",Sudan,Dated from when it was part of Sudan. No national election has been held since independence in 2011.
+South Sudan,SSD,1964,,,,1953,true,"legal right, no national elections",Sudan,Dated from when it was part of Sudan. The index records no national elections at the end of 2025.
 Spain,ESP,1931,,,1939-1975,1869,true,can vote,,"Won in 1931, lost under Franco from 1939, regained after his death."
 Sri Lanka,LKA,1932,,,,1932,false,can vote,,
 Sudan,SDN,1964,,,,1953,true,"legal right, no national elections",,
@@ -193,8 +193,8 @@ Uruguay,URY,1932,,,,1918,true,can vote,,
 Uzbekistan,UZB,1922,,,,1922,true,can vote,USSR,
 Vanuatu,VUT,1975,,,,1975,false,can vote,,
 Venezuela,VEN,1946,,,1949-1949,1858,true,can vote,,"The index records no right to vote in 1949, the year after a military coup."
-Vietnam,VNM,1954,1945,some women,,1954,true,can vote,North Vietnam and South Vietnam,The index dates the right to 1945 in the North and 1954 in the South.
+Vietnam,VNM,1954,1945,some women,,1954,true,can vote,North Vietnam and South Vietnam,The index dates the right to 1945 in the North and 1954 in the South. We use the later year.
 Western Sahara,ESH,2008,,,,2008,false,can vote,,
-Yemen,YEM,1970,1967,some women,1974-1987,1970,true,"legal right, no national elections",North Yemen and South Yemen,"The index dates the right to 1967 in the South and 1970 in the North, where it lapsed from 1974 to 1987."
+Yemen,YEM,1970,1967,some women,1974-1987,1970,true,"legal right, no national elections",North Yemen and South Yemen,"The index dates the right to 1967 in the South and 1970 in the North, where it lapsed from 1974 to 1987. We use the later year."
 Zambia,ZMB,1964,,,,1964,true,can vote,,
 Zimbabwe,ZWE,1979,1919,some women,,1979,true,can vote,,White women could vote from 1919. Voting for all adults came with the 1979 election.
