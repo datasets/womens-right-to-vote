@@ -1,0 +1,812 @@
+{
+  "name": "womens-right-to-vote",
+  "title": "When Women Won the Vote, by Country",
+  "description": "Swiss women got the vote in 1971, 65 years after Finland's, and Kuwait's first voted in a national election in 2006. The year women could vote in national elections in 199 countries and territories, with votes later lost and regained.",
+  "keywords": [
+    "women's right to vote by country",
+    "when did women get the vote",
+    "women's suffrage",
+    "women's suffrage timeline",
+    "first country to give women the vote",
+    "last country to give women the vote",
+    "countries where women can't vote"
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero: the Lexical Index of Electoral Democracy is dedicated to the public domain by its author. Please credit Svend-Erik Skaaning.",
+      "path": "https://doi.org/10.7910/DVN/WPKNIT"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Svend-Erik Skaaning, Lexical Index of Electoral Democracy (LIED), version 6.9, Harvard Dataverse",
+      "path": "https://doi.org/10.7910/DVN/WPKNIT"
+    },
+    {
+      "title": "Our World in Data, snapshot of the index's original file and correction for India",
+      "path": "https://ourworldindata.org/grapher/universal-suffrage-women-lexical"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 500,
+    "gate": {
+      "resources": {
+        "womens-vote-by-country": {
+          "key": "country",
+          "maxKeyLoss": 0,
+          "minRows": 199
+        },
+        "countries-by-year": {
+          "key": "year",
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "index-by-year": {
+          "key": [
+            "country",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0,
+          "minRows": 33000
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "womens-vote-by-country",
+      "path": "data/womens-vote-by-country.csv",
+      "title": "The year women won the vote in national elections, one row per country",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory. All 199 that the index covers in its latest year."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter ISO country code (XKX for Kosovo). Blank for Somaliland; Gaza and the West Bank share PSE."
+          },
+          {
+            "name": "first_year",
+            "type": "year",
+            "description": "First year in which virtually all adult women citizens had the legal right to vote in national elections, according to the index. Blank if never. The index looks at 31 December and ignores limits based on age."
+          },
+          {
+            "name": "earlier_date",
+            "type": "year",
+            "description": "An earlier date that other sources give, such as when only some women could vote. Filled in by hand for the countries we checked; blank does not mean there was none."
+          },
+          {
+            "name": "earlier_type",
+            "type": "string",
+            "description": "What the earlier date refers to.",
+            "constraints": {
+              "enum": [
+                "some women",
+                "law passed",
+                "local elections only",
+                "other sources"
+              ]
+            }
+          },
+          {
+            "name": "years_lost",
+            "type": "string",
+            "description": "Years when a right already won was taken away, for example 1939-1975. An open end means it is still lost in the index's latest year."
+          },
+          {
+            "name": "men_first_year",
+            "type": "year",
+            "description": "First year in which virtually all adult men citizens had the right to vote, on the same rules. Some countries, such as France and Colombia, took it away again for a time."
+          },
+          {
+            "name": "independent_then",
+            "type": "boolean",
+            "description": "Whether the index counts the country as independent in first_year. False for colonies, self-governing colonies and occupied countries."
+          },
+          {
+            "name": "status_now",
+            "type": "string",
+            "description": "Position at the end of the index's latest year. 'No national elections' means the index records no elected national legislature or leader at that point. It says nothing about whether elections are free.",
+            "constraints": {
+              "enum": [
+                "can vote",
+                "legal right, no national elections",
+                "no vote",
+                "no vote, no national elections"
+              ]
+            }
+          },
+          {
+            "name": "dated_from",
+            "type": "string",
+            "description": "The earlier state whose date is used, for countries that came out of another one, such as the USSR."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What to know about this date: limits by race, literacy or age, and where the index differs from other sources. Written by DataHub."
+          }
+        ]
+      }
+    },
+    {
+      "name": "countries-by-year",
+      "path": "data/countries-by-year.csv",
+      "title": "How many of today's 199 countries gave women and men the vote, each year since 1789",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year (position on 31 December)."
+          },
+          {
+            "name": "women",
+            "type": "integer",
+            "description": "Number of today's countries where virtually all adult women had the legal right to vote in national elections. Counted by DataHub from the index."
+          },
+          {
+            "name": "men",
+            "type": "integer",
+            "description": "The same count for men."
+          }
+        ]
+      }
+    },
+    {
+      "name": "index-by-year",
+      "path": "data/index-by-year.csv",
+      "title": "The index year by year for 242 present and past countries, 1789 to now",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, colony or former state, as listed in the index."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year (position on 31 December)."
+          },
+          {
+            "name": "women",
+            "type": "boolean",
+            "description": "Whether virtually all adult women citizens had the legal right to vote in national elections."
+          },
+          {
+            "name": "men",
+            "type": "boolean",
+            "description": "Whether virtually all adult men citizens had the legal right to vote in national elections."
+          },
+          {
+            "name": "elections",
+            "type": "boolean",
+            "description": "Whether the index records an elected national legislature or national leader."
+          },
+          {
+            "name": "independent",
+            "type": "boolean",
+            "description": "Whether the index counts it as an independent state."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "year-by-country",
+      "title": "Swiss women got the vote in 1971, 65 years after Finland's",
+      "description": "The year all women could vote in national elections, in 19 countries. Grey dots show when only some could: in the US from 1920, where literacy tests and poll taxes still kept many out until 1965; in South Africa from 1930, for white women only.",
+      "resources": [
+        "womens-vote-by-country"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 440,
+        "transform": [
+          {
+            "filter": {
+              "field": "country",
+              "oneOf": [
+                "New Zealand",
+                "Finland",
+                "Norway",
+                "Denmark",
+                "Russia",
+                "Germany",
+                "United Kingdom",
+                "Spain",
+                "France",
+                "Italy",
+                "Argentina",
+                "India",
+                "Egypt",
+                "Iran",
+                "United States",
+                "Switzerland",
+                "Brazil",
+                "South Africa",
+                "Kuwait"
+              ]
+            }
+          },
+          {
+            "calculate": "isDate(datum.first_year) ? utcyear(datum.first_year) : toNumber(datum.first_year)",
+            "as": "all_y"
+          },
+          {
+            "calculate": "datum.earlier_type == 'some women' ? (isDate(datum.earlier_date) ? utcyear(datum.earlier_date) : toNumber(datum.earlier_date)) : null",
+            "as": "some_y"
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum.some_y != null"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "color": "#8b929d",
+              "strokeWidth": 1.5
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": [
+                  "New Zealand",
+                  "Finland",
+                  "Norway",
+                  "Denmark",
+                  "Russia",
+                  "Germany",
+                  "United Kingdom",
+                  "Spain",
+                  "France",
+                  "Italy",
+                  "Argentina",
+                  "India",
+                  "Egypt",
+                  "Iran",
+                  "United States",
+                  "Switzerland",
+                  "Brazil",
+                  "South Africa",
+                  "Kuwait"
+                ],
+                "axis": {
+                  "title": null,
+                  "labelFontSize": 12,
+                  "ticks": false,
+                  "domain": false
+                }
+              },
+              "x": {
+                "field": "some_y",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    1890,
+                    2012
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "values": [
+                    1900,
+                    1920,
+                    1940,
+                    1960,
+                    1980,
+                    2000
+                  ]
+                }
+              },
+              "x2": {
+                "field": "all_y"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.some_y != null"
+              },
+              {
+                "calculate": "'Some women'",
+                "as": "who"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 70,
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": [
+                  "New Zealand",
+                  "Finland",
+                  "Norway",
+                  "Denmark",
+                  "Russia",
+                  "Germany",
+                  "United Kingdom",
+                  "Spain",
+                  "France",
+                  "Italy",
+                  "Argentina",
+                  "India",
+                  "Egypt",
+                  "Iran",
+                  "United States",
+                  "Switzerland",
+                  "Brazil",
+                  "South Africa",
+                  "Kuwait"
+                ],
+                "axis": {
+                  "title": null,
+                  "labelFontSize": 12,
+                  "ticks": false,
+                  "domain": false
+                }
+              },
+              "x": {
+                "field": "some_y",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    1890,
+                    2012
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "values": [
+                    1900,
+                    1920,
+                    1940,
+                    1960,
+                    1980,
+                    2000
+                  ]
+                }
+              },
+              "color": {
+                "field": "who",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "All women",
+                    "Some women"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "title": "Country"
+                },
+                {
+                  "field": "some_y",
+                  "title": "Some women could vote from",
+                  "format": "d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "calculate": "'All women'",
+                "as": "who"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 90,
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": [
+                  "New Zealand",
+                  "Finland",
+                  "Norway",
+                  "Denmark",
+                  "Russia",
+                  "Germany",
+                  "United Kingdom",
+                  "Spain",
+                  "France",
+                  "Italy",
+                  "Argentina",
+                  "India",
+                  "Egypt",
+                  "Iran",
+                  "United States",
+                  "Switzerland",
+                  "Brazil",
+                  "South Africa",
+                  "Kuwait"
+                ],
+                "axis": {
+                  "title": null,
+                  "labelFontSize": 12,
+                  "ticks": false,
+                  "domain": false
+                }
+              },
+              "x": {
+                "field": "all_y",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    1890,
+                    2012
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "values": [
+                    1900,
+                    1920,
+                    1940,
+                    1960,
+                    1980,
+                    2000
+                  ]
+                }
+              },
+              "color": {
+                "field": "who",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "All women",
+                    "Some women"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "title": "Country"
+                },
+                {
+                  "field": "all_y",
+                  "title": "All women could vote from",
+                  "format": "d"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 9,
+              "color": "#111827",
+              "fontSize": 11
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": [
+                  "New Zealand",
+                  "Finland",
+                  "Norway",
+                  "Denmark",
+                  "Russia",
+                  "Germany",
+                  "United Kingdom",
+                  "Spain",
+                  "France",
+                  "Italy",
+                  "Argentina",
+                  "India",
+                  "Egypt",
+                  "Iran",
+                  "United States",
+                  "Switzerland",
+                  "Brazil",
+                  "South Africa",
+                  "Kuwait"
+                ],
+                "axis": {
+                  "title": null,
+                  "labelFontSize": 12,
+                  "ticks": false,
+                  "domain": false
+                }
+              },
+              "x": {
+                "field": "all_y",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    1890,
+                    2012
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "values": [
+                    1900,
+                    1920,
+                    1940,
+                    1960,
+                    1980,
+                    2000
+                  ]
+                }
+              },
+              "text": {
+                "field": "all_y",
+                "type": "quantitative",
+                "format": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "countries-over-time",
+      "title": "Women had the vote in 50 countries in 1945, and in 193 by 2025",
+      "description": "How many of today's 199 countries and territories gave women, and men, the right to vote in national elections. In 17 of the 193 no national elections were under way at the end of 2025.",
+      "resources": [
+        "countries-by-year"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.yr >= 1850"
+          },
+          {
+            "fold": [
+              "women",
+              "men"
+            ],
+            "as": [
+              "k",
+              "n"
+            ]
+          },
+          {
+            "calculate": "toNumber(datum.n)",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.k == 'women' ? 'Women' : 'Men'",
+            "as": "series"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.2
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 7
+                },
+                "scale": {
+                  "domainMin": 1850,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Countries with the right to vote"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    200
+                  ]
+                }
+              },
+              "color": {
+                "field": "series",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "Women",
+                    "Men"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "series",
+                  "title": "Who"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "Countries"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.k == 'women' && (datum.yr == 1945 || datum.yr == 2025)"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "color": "#111827",
+              "size": 55,
+              "opacity": 1
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.k == 'women' && datum.yr == 1945"
+              },
+              {
+                "calculate": "datum.v + ' in 1945'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 10,
+              "dy": 6,
+              "color": "#111827",
+              "fontSize": 12
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.k == 'women' && datum.yr == 2025"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dy": 16,
+              "color": "#111827",
+              "fontSize": 12
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": "d"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
